@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahesh Kumar Reddy - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Mahesh Kumar Reddy</h1>
+        <p>Web Developer | Designer | Student at KL University</p>
+    </header>
+
+    <section class="about">
+        <h2>About Me</h2>
+        <p>
+            I'm a passionate web developer skilled in HTML, CSS, and JavaScript.
+            I enjoy creating responsive and user-friendly web experiences.
+        </p>
+    </section>
+
+    <section class="projects">
+        <h2>My Projects</h2>
+        <div class="project-container">
+            <article class="project-card">
+                <h3>Project 1: Portfolio Website</h3>
+                <p>A personal website built using HTML, CSS, and Flexbox.</p>
+            </article>
+
+            <article class="project-card">
+                <h3>Project 2: To-Do App</h3>
+                <p>A simple task management app built with JavaScript.</p>
+            </article>
+
+            <article class="project-card">
+                <h3>Project 3: Responsive Blog</h3>
+                <p>A blog layout designed with CSS Grid and media queries.</p>
+            </article>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Mahesh Kumar Reddy | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
